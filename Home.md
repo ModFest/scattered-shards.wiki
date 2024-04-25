@@ -1,1 +1,1 @@
-Welcome to the scattered-shards wiki!
+Welcome to the Scattered Shards wiki!
