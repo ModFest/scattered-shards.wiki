@@ -59,3 +59,8 @@ Scattered Shards comes bundles with three shard collection sounds for use in sha
 - **`scattered_shards:collect_visitor`**: A low-level collection sound for obvious shards.
 - **`scattered_shards:collect_challenge`**: A sound with a little more flair for challenging shards.
 - **`scattered_shards:collect_secret`**: A drawn-out "mission complete" sound for very well-hidden shards.
+
+## Further Examples
+
+- [BlanketCon '23 Shard Data](https://github.com/ModFest/scattered-shards/tree/1.20.4/bc23-shards) found in this repository
+- [ModFest 1.20 Shard Data](https://github.com/ModFest/modfest-1-20/tree/main/pack/config/openloader/data/shards-modfest-1-20); includes six shard types
