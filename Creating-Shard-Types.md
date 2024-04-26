@@ -24,6 +24,7 @@ Then, in a single file, map resource locations of shard types to their correspon
       "sound_id": "minecraft:entity.llama.swag"
     },
     "list_order": 1
+  }
 }
 ```
 
